@@ -1,0 +1,57 @@
+import { Card, CardContent } from "@/components/ui/card"; import { Button } from "@/components/ui/button"; import { motion } from "framer-motion";
+
+export default function Home() { return ( <div className="min-h-screen bg-gray-50 text-gray-900"> {/* Header */} <header className="flex justify-between items-center p-6 shadow bg-white"> <h1 className="text-2xl font-bold text-blue-600">AvirkTech</h1> <nav className="space-x-6"> <a href="#about" className="hover:text-blue-600">About</a> <a href="#services" className="hover:text-blue-600">Services</a> <a href="#products" className="hover:text-blue-600">Products</a> <a href="#contact" className="hover:text-blue-600">Contact</a> </nav> </header>
+
+{/* Hero Section */}
+  <section className="flex flex-col items-center justify-center text-center py-20 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+    <motion.h2 initial={{opacity:0, y:20}} animate={{opacity:1, y:0}} transition={{duration:0.6}} className="text-4xl font-bold mb-4">
+      Powering Innovation in Electronics, Electricals & Software
+    </motion.h2>
+    <p className="max-w-2xl mb-6">
+      At AvirkTech, we deliver cutting-edge solutions in electronics, reliable electrical services, and innovative software products to empower businesses and individuals.
+    </p>
+    <Button className="bg-white text-blue-600 font-semibold hover:bg-gray-100">Get in Touch</Button>
+  </section>
+
+  {/* About Section */}
+  <section id="about" className="py-16 px-6 max-w-6xl mx-auto">
+    <h3 className="text-3xl font-bold text-center mb-8">About Us</h3>
+    <p className="text-center max-w-3xl mx-auto">
+      AvirkTech is a forward-thinking company focused on creating sustainable and reliable technological solutions. Our expertise spans across electronics manufacturing, electrical project execution, and custom software development.
+    </p>
+  </section>
+
+  {/* Services Section */}
+  <section id="services" className="py-16 bg-gray-100 px-6">
+    <h3 className="text-3xl font-bold text-center mb-10">Our Services</h3>
+    <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <Card className="shadow-lg">
+        <CardContent className="p-6">
+          <h4 className="text-xl font-semibold mb-2">Electronics</h4>
+          <p>Designing and manufacturing high-quality electronic devices tailored for modern industries.</p>
+        </CardContent>
+      </Card>
+      <Card className="shadow-lg">
+        <CardContent className="p-6">
+          <h4 className="text-xl font-semibold mb-2">Electricals</h4>
+          <p>Providing electrical installations, maintenance, and automation services for businesses & homes.</p>
+        </CardContent>
+      </Card>
+      <Card className="shadow-lg">
+        <CardContent className="p-6">
+          <h4 className="text-xl font-semibold mb-2">Software</h4>
+          <p>Developing software solutions including web, mobile, and enterprise applications for clients worldwide.</p>
+        </CardContent>
+      </Card>
+    </div>
+  </section>
+
+  {/* Products Section */}
+  <section id="products" className="py-16 px-6 max-w-6xl mx-auto">
+    <h3 className="text-3xl font-bold text-center mb-10">Our Products</h3>
+    <div className="grid md:grid-cols-3 gap-8">
+      <Card className="shadow-md">
+        <CardContent className="p-6">
+          <h4 className="font-semibold mb-2">Smart Home Devices</h4>
+          <p>IoT-enabled devices for smarter living.</p>
+
